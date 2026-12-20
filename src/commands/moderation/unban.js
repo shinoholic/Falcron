@@ -65,7 +65,7 @@ export default new UnbanCommand();
 
 /**
  * Project: Falcron
- * Author: shinoholic (Aegis)
+ * Author: shinoholic (Shin)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

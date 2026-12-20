@@ -31,7 +31,7 @@
 
   /**
    * Project: Falcron
-   * Author: shinoholic (Aegis)
+   * Author: shinoholic (Shin)
    * Organization: AeroX Development
    * GitHub: https://github.com/AeroXDevs
    * License: Custom
