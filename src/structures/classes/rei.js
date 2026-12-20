@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 /**
  * In-memory LRU-style key-value store backed by a Map.
  * Evicts the oldest entry when capacity is exceeded.
@@ -611,7 +611,7 @@ export class ReiT extends Rei {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

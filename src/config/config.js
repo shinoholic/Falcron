@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 export const config = {
         token: process.env.DISCORD_TOKEN || '',
         clientId: process.env.DISCORD_CLIENT_ID || '',
@@ -36,7 +36,7 @@ export const config = {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

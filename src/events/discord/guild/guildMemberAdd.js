@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 import { db } from '#dbManager';
 import { resolveInviteVariables, DEFAULT_JOIN_MESSAGE } from '#utils';
 import { resolveGreetVariables } from '../../../utils/resolveGreetVariables.js';
@@ -154,7 +154,7 @@ export default {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

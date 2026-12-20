@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 /**
  * Returns a promise that resolves after `ms` milliseconds.
  * @param {number} ms
@@ -11,7 +11,7 @@ export async function sleep(ms) {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

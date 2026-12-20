@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 import { logger } from '#utils';
 
 /**
@@ -89,7 +89,7 @@ export default class DiscordHandler {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 import { GuildRepository } from '#dbRepo/guilds';
 import { config } from '#config';
 import { logger } from '#utils';
@@ -529,7 +529,7 @@ export class GuildService {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

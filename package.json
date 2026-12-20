@@ -1,7 +1,7 @@
 {
   "name": "falcron",
   "version": "1.0.0",
-  "description": "A feature-rich, modular Discord bot built with Discord.js — developed by itsfizys under AeroX Development.",
+  "description": "A feature-rich, modular Discord bot built with Discord.js — developed by shinoholic under AeroX Development.",
   "type": "module",
   "scripts": {
     "start": "node src/bot.js",
@@ -39,7 +39,7 @@
     "invite-tracker",
     "giveaway"
   ],
-  "author": "itsfizys (https://github.com/AeroXDevs)",
+  "author": "shinoholic (https://github.com/AeroXDevs)",
   "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/AeroXDevs",
   "bugs": {

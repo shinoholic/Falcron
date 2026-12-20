@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 export * from './logger.js';
 export * from './permissionHandler.js';
 export * from './common.js';
@@ -14,7 +14,7 @@ export * from './resolveGreetVariables.js';
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

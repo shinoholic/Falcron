@@ -141,7 +141,7 @@
 
   ## Credits
 
-  **Developer** — [itsfizys](https://github.com/itsfizys)
+  **Developer** — [shinoholic](https://github.com/shinoholic)
   **Organisation** — [AeroX Development](https://github.com/AeroXDevs)
   **Handler** — Built using the [bre4d777/handler](https://github.com/bre4d777/handler) framework by [bre4d777](https://github.com/bre4d777)
 

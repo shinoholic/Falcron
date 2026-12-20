@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 import { REST } from '@discordjs/rest';
 import { Client, GatewayIntentBits, Options, Partials } from 'discord.js';
 import { createRequire } from 'module';
@@ -179,7 +179,7 @@ export class Bot extends Client {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

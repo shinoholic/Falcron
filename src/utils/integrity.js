@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 import { readFileSync } from 'fs';
 import { createHash } from 'crypto';
 import { fileURLToPath } from 'url';
@@ -50,7 +50,7 @@ const _fail = (silent) => {
             '  ║  One or more protected files have been modified.        ║\n' +
             '  ║  Restore original credits to run the bot.               ║\n' +
             '  ╠══════════════════════════════════════════════════════════╣\n' +
-            '  ║  Developer : itsfizys  |  AeroX Development             ║\n' +
+            '  ║  Developer : shinoholic  |  AeroX Development             ║\n' +
             '  ║  Support   : https://discord.gg/AeroX                   ║\n' +
             '  ╚══════════════════════════════════════════════════════════╝\n' +
             '\x1b[0m\n'
@@ -98,7 +98,7 @@ export function _startWatch(client) {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

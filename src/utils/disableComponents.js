@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 import { logger } from '#utils';
 import { ComponentType, ButtonStyle, MessageFlags } from 'discord.js';
 
@@ -80,7 +80,7 @@ export function _disableNested(comps) {
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

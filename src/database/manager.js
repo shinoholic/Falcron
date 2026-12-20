@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 import { MongoDatabase } from './mongodb.js';
 import { GuildService } from '#dbServices/guilds';
 import { BlacklistService } from '#dbServices/blacklist';
@@ -92,7 +92,7 @@ export const db = getDb();
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom

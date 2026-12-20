@@ -1,5 +1,5 @@
 // Falcron | AeroX Development
-// Author: itsfizys
+// Author: shinoholic
 import { Command } from '#command';
 import { ApplicationCommandOptionType, PermissionFlagsBits } from 'discord.js';
 import { resolveInviteVariables } from '#utils';
@@ -54,7 +54,7 @@ export default new TestMessageCommand();
 
 /**
  * Project: Falcron
- * Author: itsfizys (Aegis)
+ * Author: shinoholic (Aegis)
  * Organization: AeroX Development
  * GitHub: https://github.com/AeroXDevs
  * License: Custom
